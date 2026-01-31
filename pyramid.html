@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rotating 3D Pyramid</title>
+    <style>
+        body {
+            margin: 0; }  /*removes white spacing around the page */
+        canvas { 
+            width: 100vw; height: 100vh; display: block; }   /* 100vw = 100% of viewport width, 100vh = 100% of viewport height, display block removes small gaps caused by inline elements */
+    </style>
+</head>
+<body>
+    <canvas id="glCanvas"></canvas>  
+    <!-- creates a drawing surface 
+    id="glCanvas" lets js find and use it
+    this is where webgl render the 3d pyramid -->
+    <script src="pyramid.js"></script>
+</body>
+</html>
